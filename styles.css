@@ -944,19 +944,6 @@ button {
   background: linear-gradient(135deg, #4364ff, #d158e8);
 }
 
-.video-pill-label {
-  padding: 0.35rem 0.9rem;
-  border-radius: 999px;
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: clamp(0.75rem, 1vw, 0.9rem);
-  letter-spacing: 0.02em;
-  color: var(--white);
-  background: rgba(16, 20, 52, 0.64);
-  border: 1px solid rgba(255, 255, 255, 0.42);
-  backdrop-filter: blur(8px);
-}
-
 .video-iframe {
   position: absolute;
   inset: 0;
